@@ -2,5 +2,5 @@
 window.LINKS = {
   fabric: "",      // ARC-MINERS-Fabric zip
   neoforge: "",    // ARC-MINERS-NeoForge zip
-  github: ""       // the repository, for example https://github.com/T4V00/arc-miners
+  github: "https://github.com/T4V00/arc-miners"       // the repository, for example https://github.com/T4V00/arc-miners
 };
