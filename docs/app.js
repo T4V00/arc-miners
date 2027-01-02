@@ -32,8 +32,6 @@
   // Links from links.js. An empty one shows as "coming soon" or stays hidden
   var L=window.LINKS||{},ok=function(u){return /^https:\/\//.test(u||'')};
   document.querySelectorAll('[data-link]').forEach(function(a){var u=L[a.dataset.link];if(ok(u))a.href=u+(a.dataset.add||'');else if(a.dataset.off==='text')a.replaceWith(a.textContent);else a.hidden=true});
-  // Key in links.js: curse_, files_ or mod_ plus fabric or neoforge
-  var dl=$('#dl');if(dl){var ra=[].slice.call(document.querySelectorAll('[name=ld],[name=wh]')),val=function(n){return document.querySelector('[name='+n+']:checked').value};
-    var up=function(){var l=val('ld'),w=val('wh'),u=L[w+'_'+l];$('#modneeds').hidden=w!=='mod';$('#dls').textContent=ok(u)?dl.dataset[l]:dl.dataset.soon;dl.classList.toggle('soon',!ok(u));if(ok(u)){dl.href=u;dl.removeAttribute('aria-disabled')}else{dl.removeAttribute('href');dl.setAttribute('aria-disabled','true')}};
-    ra.forEach(function(r){r.onchange=up});up()}
+  // Download buttons: data-dl is the key in links.js
+  document.querySelectorAll('[data-dl]').forEach(function(a){var u=L[a.dataset.dl];if(ok(u))a.href=u;else{a.classList.add('soon');a.setAttribute('aria-disabled','true');a.querySelector('span').textContent=a.dataset.soon}});
 })();
