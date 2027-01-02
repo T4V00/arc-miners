@@ -32,6 +32,6 @@
   // Links from links.js. An empty one shows as "coming soon" or stays hidden
   var L=window.LINKS||{},ok=function(u){return /^https:\/\//.test(u||'')};
   document.querySelectorAll('[data-link]').forEach(function(a){var u=L[a.dataset.link];if(ok(u))a.href=u+(a.dataset.add||'');else if(a.dataset.off==='text')a.replaceWith(a.textContent);else a.hidden=true});
-  // Download buttons: data-dl is the key in links.js
+  // Only for older pages still in a browser's cache: links now come written in the page
   document.querySelectorAll('[data-dl]').forEach(function(a){var u=L[a.dataset.dl];if(ok(u))a.href=u;else{a.classList.add('soon');a.setAttribute('aria-disabled','true');a.querySelector('span').textContent=a.dataset.soon}});
 })();

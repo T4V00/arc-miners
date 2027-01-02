@@ -1,6 +1,6 @@
 # ARC MINERS
 
-**Version 0.16.2 alpha.** A Minecraft 1.21.1 modpack for Fabric and NeoForge, inspired by ARC Raiders. Fight 24 kinds of ARC with 26 weapons, explore seven regions, finish 141 missions and build Speranza, your own underground city.
+**Version 0.16.8 alpha.** A Minecraft 1.21.1 modpack for Fabric and NeoForge, inspired by ARC Raiders. Fight 25 kinds of ARC with 26 weapons, explore seven regions and build Speranza, your own underground city. The ARC journal has 141 missions and the modpack quest book has 184.
 
 **[Website and wiki](https://t4v00.github.io/arc-miners/)** · **[En español](https://t4v00.github.io/arc-miners/es/)** · **[KO-FI](https://ko-fi.com/t4v0_)**
 
