@@ -1,10 +1,9 @@
-// Paste each link between the quotes. An empty download shows "Coming soon"; an empty GitHub link stays hidden.
 window.LINKS = {
-  curse_fabric: "",      // ARC-MINERS-Fabric-...-CurseForge.zip
-  curse_neoforge: "",    // ARC-MINERS-NeoForge-...-CurseForge.zip
-  files_fabric: "",      // ARC-MINERS-Fabric-...-Files.zip
-  files_neoforge: "",    // ARC-MINERS-NeoForge-...-Files.zip
-  mod_fabric: "",        // ARC-MINERS-Mod-....jar
-  mod_neoforge: "",      // the same ARC-MINERS-Mod-....jar
+  curse_fabric: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-Fabric-0.16.8-alpha-CurseForge.zip",
+  curse_neoforge: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-NeoForge-0.16.8-alpha-CurseForge.zip",
+  files_fabric: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-Fabric-0.16.8-alpha-Files.zip",
+  files_neoforge: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-NeoForge-0.16.8-alpha-Files.zip",
+  mod_fabric: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-Mod-0.16.8-alpha.jar",
+  mod_neoforge: "https://github.com/T4V00/arc-miners/releases/download/v0.16.8-alpha/ARC-MINERS-Mod-0.16.8-alpha.jar",
   github: "https://github.com/T4V00/arc-miners"
 };
